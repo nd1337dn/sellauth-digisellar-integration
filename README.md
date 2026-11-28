@@ -50,7 +50,7 @@ Plain variables in `wrangler.toml`: `SELLAUTH_SHOP_URL` (your storefront),
 
 #### Step 1. Deploy
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cheatandmate/digiseller-sellauth)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/nd1337dn/sellauth-digisellar-integration)
 
 Click the button — Cloudflare copies the repository and shows a form for the secrets.
 If the form does not ask for them: Worker → Settings → Variables and Secrets → Add →
